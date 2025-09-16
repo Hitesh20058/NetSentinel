@@ -1,0 +1,35 @@
+[36m[2025-08-17 10:01:51][0m Fetching facebook => https://facebook.com/hitesh
+[36m[2025-08-17 10:04:24][0m Fetching twitter => https://twitter.com/jack
+[36m[2025-08-17 10:07:40][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 10:13:26][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo1.html
+[36m[2025-08-17 10:13:28][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo2.html
+[36m[2025-08-17 10:13:29][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 10:21:46][0m Fetching Github => https://github.com/Hitesh2810
+[36m[2025-08-17 10:22:26][0m Fetching Github => https://github.com/Hitesh20058
+[36m[2025-08-17 10:23:10][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 11:34:42][0m Fetching LinkedIn => https://www.linkedin.com/in/hiteshkumars/
+[31m[ERR][0m Fetch failed: https://www.linkedin.com/in/hiteshkumars/
+[36m[2025-08-17 11:36:46][0m Fetching Github => https://github.com/Hitesh2810
+[36m[2025-08-17 11:37:42][0m Fetching Gmail => hiteshkumar20058@gmail.com
+[36m[2025-08-17 11:38:20][0m Building normalized corpora from CSVs in data
+[36m[2025-08-17 11:41:14][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo1.html
+[36m[2025-08-17 11:41:15][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo2.html
+[36m[2025-08-17 11:41:16][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 11:55:15][0m Fetching Github => https://github.com/Hitesh2810/QRCryptX
+[36m[2025-08-17 11:56:13][0m Fetching Github => https://github.com/Hitesh2810/
+[36m[2025-08-17 11:56:36][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 11:58:45][0m Fetching github => https://github.com/Hitesh2810/QRCryptX/
+[36m[2025-08-17 12:01:17][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo1.html
+[36m[2025-08-17 12:01:18][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo2.html
+[36m[2025-08-17 12:01:19][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 12:02:18][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo1.html
+[36m[2025-08-17 12:02:19][0m Fetching demo => file:///home/prem/NetSentinel/data/raw/demo2.html
+[36m[2025-08-17 12:02:20][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 12:02:48][0m Fetching github => https://github.com/Hitesh2810/
+[36m[2025-08-17 12:03:01][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 12:04:37][0m Fetching Github => https://github.com/Hitesh
+[36m[2025-08-17 12:04:56][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 12:11:28][0m Fetching twitter => https://twitter.com/hashtag/scam?src=hashtag_click
+[36m[2025-08-17 12:11:51][0m Building normalized corpora from CSVs in data/processed
+[36m[2025-08-17 12:16:32][0m Fetching twitter => https://twitter.com/hashtag/scam?src=hashtag_click
+[36m[2025-08-17 22:46:22][0m Fetching instagram => https://instagram.com/404samip

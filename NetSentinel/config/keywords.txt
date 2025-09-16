@@ -1,0 +1,14 @@
+password
+passwd
+secret
+token
+api_key
+apikey
+authorization
+confidential
+private
+otp
+credit card
+ssn
+aadhaar
+pan
